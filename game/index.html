@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lullock — a moon dial that settles into night</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<main id="stage">
+  <canvas id="dial" width="1280" height="800"></canvas>
+  <header id="masthead">
+    <h1>Lullock</h1>
+    <p>a moon dial that settles into night</p>
+  </header>
+  <p id="breath-label" aria-live="polite"></p>
+  <p id="hint">drag a ring to turn it — or use ← →, and ↑ ↓ to choose a ring</p>
+  <section id="rest" class="hidden">
+    <h2>Sleep well</h2>
+    <p>the dial is still, the moon is asleep, and so soon will you be</p>
+    <button id="begin-again" type="button">begin again</button>
+  </section>
+</main>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
